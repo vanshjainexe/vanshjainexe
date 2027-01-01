@@ -145,6 +145,7 @@
       </p>
       <p align="center">
         Right now, I am going deep into the mathematical foundations of computer science and competitive programming. When I'm not studying or pushing code, I'm conducting cybersecurity research, designing production-grade consumer mobile apps, and building systems at the absolute edge of performance.
+        I absolutely love creating, making, discovering, inventing stuff, talking about creating stuff, creating stuff with other people, I love doing new things and creating things 
       </p>
       <br/>
     </td>
